@@ -1,3 +1,4 @@
+import { KokoroPanel } from '../components/rmv/KokoroPanel';
 import { useEffect, useMemo, useState } from 'react';
 import type { MetaFunction } from 'react-router';
 
@@ -80,6 +81,7 @@ export default function Studio() {
           <div><p className="text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">Radio Miréréni Village · Mayotte</p><h1 className="mt-2 text-3xl font-bold">RMV Studio <span className="text-cyan-300">IA</span></h1><p className="mt-1 text-sm text-slate-400">Atelier de préparation d’émissions</p></div>
           <a href="/" className="rounded-xl border border-white/15 px-4 py-2 text-sm text-slate-300 hover:bg-white/5">Retour à Bolt.diy</a>
         </header>
+        <KokoroPanel />
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
           <section className="rounded-2xl border border-white/10 bg-white/[.04] p-5 sm:p-7">
             <div className="mb-6 flex flex-wrap items-start justify-between gap-3"><div><h2 className="text-xl font-semibold">Conducteur d’émission</h2><p className="mt-1 text-sm text-slate-400">Préparez les séquences, le minutage et le texte de lecture.</p></div><span className="rounded-full bg-cyan-400/10 px-3 py-1 text-sm text-cyan-200">{totalMinutes} min</span></div>
